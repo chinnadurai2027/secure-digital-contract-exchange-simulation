@@ -1,0 +1,5 @@
+{
+  "name": "Secure Digital Contract Exchange Simulation",
+  "description": "A web-based simulation of a secure digital contract exchange for Hackit & Run LLP, demonstrating encryption, digital signatures, and content integrity verification between three parties using web cryptography.",
+  "requestFramePermissions": []
+}
